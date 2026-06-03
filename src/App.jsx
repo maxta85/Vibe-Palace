@@ -102,7 +102,7 @@ const fonts = `
 
 const globalStyle = `
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-  body { background: ${C.bg}; color: ${C.textPrimary}; font-family: 'Space Mono', monospace; font-size: 13px; overflow-x: hidden; }
+  body { background: ${C.bg}; color: ${C.textPrimary}; font-family: 'Space Mono', monospace; font-size: 16px; overflow-x: hidden; }
   ::-webkit-scrollbar { width: 4px; } ::-webkit-scrollbar-thumb { background: ${C.accentDim}; border-radius: 2px; }
   textarea, input { font-family: inherit; color: inherit; background: transparent; border: none; outline: none; resize: none; }
   button { cursor: pointer; font-family: inherit; }
@@ -576,7 +576,7 @@ export default function App() {
   return (
     <>
       <style>{fonts}{globalStyle}</style>
-      <div style={{ background: C.bg, minHeight: "100vh", maxWidth: 480, margin: "0 auto", position: "relative" }}>
+      <div style={{ background: C.bg, minHeight: "100vh", width: "100%", position: "relative" }}>
 
         {/* Header bar */}
         <div style={{
